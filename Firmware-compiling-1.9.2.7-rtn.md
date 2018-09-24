@@ -1,13 +1,13 @@
 ## 1. Required software
 * Linux with the following packages installed
-   * standard compilation software
-   * libncurses-dev
-   * gawk
-   * g++
-   * flex
-   * bison
-   * zlib development
-   * git
+  * standard compilation software
+  * libncurses-dev
+  * gawk
+  * g++
+  * flex
+  * bison
+  * zlib development
+  * git
 ## 2. Download the additional tools/sources
 * Toolchain [hndtools-mipsel-uclibc-4.6.4](https://github.com/wl500g/toolchain/releases)
 
