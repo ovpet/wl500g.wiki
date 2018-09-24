@@ -9,8 +9,8 @@ ASUS RT-N16, RT-N15U, RT-N12, RT-N12B1, RT-N10, RT-N10U, RT-N10UB1, WL-500gP, WL
 ASUS WL-500gP, WL-500gPv2, WL-500W, WL-500gX, WL-520gU, WL-550gE, WL-330gE, WL-320gE, WL-320gP
 
 #### Useful links ####
-  * [AsusForum.NET -- WL500g](http://wl500g.info)
   * [UnOfficial nightly builds](http://asus.vectormm.net/rtn/?C=M;O=D)
+  * [ASUS Oleg's based custom firmware](https://github.com/wl500g/wl500g)
 ---
 ### Этот проект является развитием [прошивки Олега](http://oleg.wl500g.info) ###
 
@@ -23,8 +23,8 @@ ASUS RT-N16, RT-N15U, RT-N12, RT-N12B1, RT-N10, RT-N10U, WL-500gP, WL-500gPv2, W
 ASUS WL-500gP, WL-500gPv2, WL-500W, WL-500gX, WL-520gU, WL-550gE, WL-330gE, WL-320gE, WL-320gP
 
 #### Полезные ссылки ####
-  * [AsusForum.NET -- WL500g](http://wl500g.info)
   * [Неофициальные ночные сборки](http://asus.vectormm.net/rtn/?C=M;O=D)
+  * [ASUS Oleg's based custom firmware](https://github.com/wl500g/wl500g)
 
 ---
 
