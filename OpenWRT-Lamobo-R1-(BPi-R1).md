@@ -2,5 +2,6 @@
 * [Lemaker](http://www.lemaker.org/)
 * [BananaPi R1](http://www.banana-pi.org/r1.html)
 * [BPI github](https://github.com/bpi-sinovoip)
+  * [BPI-files](https://github.com/BPI-SINOVOIP/BPI-files)
   * [linux-sunxi](https://github.com/BPI-SINOVOIP/linux-sunxi)
   * [BPI-OpenWRT](https://github.com/BPI-SINOVOIP/BPI-OpenWRT)
