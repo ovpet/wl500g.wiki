@@ -10,9 +10,7 @@ ASUS WL-500gP, WL-500gPv2, WL-500W, WL-500gX, WL-520gU, WL-550gE, WL-330gE, WL-3
 
 #### Useful links ####
   * [AsusForum.NET -- WL500g](http://wl500g.info)
-  * wl500g.info: [New oleg firmware version](http://wl500g.info/showthread.php?t=18004) thread (en)
-  * wl500g.info: [Новая прошивка Олега 1.9.2.7-d/-rtn от энтузиастов](http://wl500g.info/showthread.php?t=17136&langid=3) thread (ru)
-  * wl500g.info: [alpha rt-n firmware releases](http://wl500g.info/showthread.php?t=23223) thread (en)
+  * [UnOfficial nightly builds](http://asus.vectormm.net/rtn/?C=M;O=D)
 ---
 ### Этот проект является развитием [прошивки Олега](http://oleg.wl500g.info) ###
 
@@ -25,9 +23,8 @@ ASUS RT-N16, RT-N15U, RT-N12, RT-N12B1, RT-N10, RT-N10U, WL-500gP, WL-500gPv2, W
 ASUS WL-500gP, WL-500gPv2, WL-500W, WL-500gX, WL-520gU, WL-550gE, WL-330gE, WL-320gE, WL-320gP
 
 #### Полезные ссылки ####
-  * [AsusForum.NET -- WL500g](http://wl500g.info/?langid=3)
-  * wl500g.info: [Новая прошивка Олега 1.9.2.7-d/-rtn от энтузиастов](http://wl500g.info/showthread.php?t=17136&langid=3) thread (ru)
-  * wl500g.info: [New oleg firmware version](http://wl500g.info/showthread.php?t=18004) thread (en)
+  * [AsusForum.NET -- WL500g](http://wl500g.info)
+  * [Неофициальные ночные сборки](http://asus.vectormm.net/rtn/?C=M;O=D)
 
 ---
 
