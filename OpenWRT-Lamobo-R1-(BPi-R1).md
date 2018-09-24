@@ -14,3 +14,4 @@
     * [Sinovoip - BPi](https://www.armbian.com/download/?tx_maker=sinovoip)
     * [Cubietech](https://www.armbian.com/download/?tx_maker=cubietech)
     * [Hardkernel - Odroid](https://www.armbian.com/download/?tx_maker=hardkernel)
+* [Hardkernel](https://github.com/hardkernel)
