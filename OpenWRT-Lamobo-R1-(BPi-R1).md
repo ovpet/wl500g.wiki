@@ -1,0 +1,6 @@
+* [OpenWRT Wiki - BananaPi R1](https://wiki.openwrt.org/fr/toh/lamobo/r1?s[]=bpi&s[]=r1)
+* [Lemaker](http://www.lemaker.org/)
+* [BananaPi R1](http://www.banana-pi.org/r1.html)
+* [BPI github](https://github.com/bpi-sinovoip)
+  * [linux-sunxi](https://github.com/BPI-SINOVOIP/linux-sunxi)
+  * [BPI-OpenWRT](https://github.com/BPI-SINOVOIP/BPI-OpenWRT)
