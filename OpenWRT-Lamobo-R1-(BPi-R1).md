@@ -9,7 +9,8 @@
   * [linux-sunxi](https://github.com/BPI-SINOVOIP/linux-sunxi)
   * [BPI-OpenWRT](https://github.com/BPI-SINOVOIP/BPI-OpenWRT)
   * [libvdpau-sunxi - BPi fork](https://github.com/BPI-SINOVOIP/libvdpau-sunxi)
-  * [BananaPi Debian - Armbian](https://github.com/BPI-SINOVOIP/BananaPI-Debian)
-    * [Lamobo R1](https://www.armbian.com/lamobo-r1/)
-    * [Odroid XU4](https://www.armbian.com/odroid-xu4/)
-    * [Odroid C2](https://www.armbian.com/odroid-c2/)
+  * [BananaPi Debian](https://github.com/BPI-SINOVOIP/BananaPI-Debian)
+  * Armbian
+    * [Sinovoip - BPi](https://www.armbian.com/download/?tx_maker=sinovoip)
+    * [Cubietech](https://www.armbian.com/download/?tx_maker=cubietech)
+    * [Hardkernel - Odroid](https://www.armbian.com/download/?tx_maker=hardkernel)
