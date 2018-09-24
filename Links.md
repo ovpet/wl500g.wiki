@@ -4,5 +4,5 @@
 * [DD-WRT firmware](http://www.dd-wrt.com/)
 * [CDMA@wifi firmware](http://koppel.cz/cdmawifi/)
 * [Tomato ND USB firmware](http://tomatousb.org/)
-* [AsusForum.NET -- WL500g](http://wl500g.info/)
+* [ASUS Oleg's based custom firmware](https://github.com/wl500g/wl500g)
 
