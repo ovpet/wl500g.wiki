@@ -6,3 +6,5 @@
 * [Tomato ND USB firmware](http://tomatousb.org/)
 * [ASUS Oleg's based custom firmware](https://github.com/wl500g/wl500g)
 
+* [Сети для самых маленьких](https://github.com/eucariot/SDSM)
+
