@@ -1,3 +1,4 @@
+* [mikrotik.com-software](https://mikrotik.com/download)
 * [Настройка оборудования MikroTik](https://buywifi.ru/blog/mikrotik/)
 * [mikrotik.wiki](https://mikrotik.wiki/wiki)
 * [[mikrotik]](https://habr.com/ru/search/?target_type=posts&q=%5Bmikrotik%5D&order_by=date)
