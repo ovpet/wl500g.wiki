@@ -9,3 +9,4 @@
 * [Fido/FTN](https://github.com/Mithgol/phido)
 * [Все эхи](https://wfido.ru/all/c)
 * [forum.wfido.ru](http://forum.wfido.ru/)
+* [kubik-fido.blogspot.com](http://kubik-fido.blogspot.com/)
