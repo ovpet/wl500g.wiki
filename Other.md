@@ -11,3 +11,4 @@
 * [forum.wfido.ru](http://forum.wfido.ru/)
 * [kubik-fido.blogspot.com](http://kubik-fido.blogspot.com/)
 * [fidoweb.ru](http://fidoweb.ru/)
+* [FAQ](https://flibusta.su/book/64712-eto-vashe-fido/read/full/)
